@@ -29,6 +29,7 @@ nav a[aria-current="page"] { color:#fff; font-weight:700; }
 .notice { display:inline-block; margin:0 0 16px; padding:4px 12px; border:1px solid #9aa1ab; border-radius:999px; font-size:.9rem; color:#d5d8dd; }
 .btn-ghost { background:transparent; color:#fff; border:2px solid var(--accent); padding:10px 22px; margin-left:8px; }
 .narrow { max-width: 760px; }
+.holiday { background:var(--accent); color:#111; text-align:center; padding:12px 0; font-size:1.05rem; }
 .page-title { background: linear-gradient(135deg, #111111, #1f2a0a); color:#fff; padding:48px 0; }
 .page-title h1 { margin:0 0 8px; font-size: clamp(1.9rem, 5vw, 2.8rem); }
 .page-title .lead { margin-bottom:0; }
